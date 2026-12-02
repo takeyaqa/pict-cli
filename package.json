@@ -39,8 +39,8 @@
     "@takeyaqa/pict-wasm": "3.7.4-wasm.30"
   },
   "devDependencies": {
-    "oxfmt": "^0.75.0",
-    "oxlint": "^1.90.0"
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
   },
   "devEngines": {
     "packageManager": {
